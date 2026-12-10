@@ -41,6 +41,21 @@ export const images = [
 
 export const portfolioItems = [
   {
+    title: '춘천 퇴계 쌍용스윗닷홈 104동 목공 — 전실 가벽 슬라이딩 도어·TV 반매립 가벽·아치·터닝도어',
+    category: '주거 · 아파트 목공 5일',
+    price: '780만원 · 목수 4명 5일',
+    desc: '철거가 끝난 집에서 전실을 반으로 나눠 방을 만들고 슬라이딩 도어를 달았습니다. TV 벽은 반매립 가벽에 메지를 넣었고, 아치 2곳과 터닝도어 2곳, 안방 템바보드 헤드보드, 에어컨 단내림 4곳을 작업했습니다. 안방 입구는 아치에서 문틀로 바꿨습니다.',
+    href: '/blog/2026-12-chuncheon-ssangyong-sweetdothome',
+    tags: ['전실 가벽', '슬라이딩 도어', 'TV 반매립 가벽', '아치', '터닝도어'],
+    images: [
+      { src: '/images/chuncheon-01.jpg', alt: '춘천 쌍용스윗닷홈 104동 완공된 거실' },
+      { src: '/images/chuncheon-03.jpg', alt: '전실 안쪽 방으로 들어가는 슬라이딩 도어, 둥근 모서리 창' },
+      { src: '/images/chuncheon-08.jpg', alt: '완공된 월패드 벽, 세로 메지' },
+      { src: '/images/chuncheon-09.jpg', alt: '주방 쪽 아치' },
+      { src: '/images/chuncheon-12.jpg', alt: '안방 침대 헤드보드' },
+    ],
+  },
+  {
     title: '마포 래미안 푸르지오 103동 목공 — 전실 가벽 신발장 자리·문선 3개 덧댐·몰딩 이음',
     category: '주거 · 아파트 목공',
     price: '100만원',
@@ -239,6 +254,7 @@ export const services = [
 ];
 
 export const blogPosts = [
+  { title: '춘천 퇴계 쌍용스윗닷홈 104동 목공 — 전실 가벽 슬라이딩 도어·TV 반매립 가벽·아치·터닝도어', price: '780만원', href: '/blog/2026-12-chuncheon-ssangyong-sweetdothome' },
   { title: '마포 래미안 푸르지오 103동 목공 — 전실 가벽 신발장 자리·문선 3개 덧댐·몰딩 이음 하루', price: '100만원', href: '/blog/2026-11-mapo-raemian-prugio' },
   { title: '검단 힐스테이트신검단센트럴 목공 — 중문 레일 매립 히든 레일 박스 2개소·우물천장 라운드', price: '190만원', href: '/blog/2026-11-geumdan-hillstate-central' },
   { title: '다산 한신더휴 8단지 50평 목공 — 후드 천장 보강·가벽 철거 후 천장·평몰딩 이틀', price: '300만원', href: '/blog/2026-11-dasan-hansin-thehue' },
